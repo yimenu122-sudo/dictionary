@@ -1,0 +1,61 @@
+﻿On branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	deleted:    .gitignore
+	deleted:    .vscode/extensions.json
+	deleted:    .vscode/settings.json
+	deleted:    README.md
+	deleted:    app.json
+	deleted:    app/(tabs)/_layout.tsx
+	deleted:    app/(tabs)/explore.tsx
+	deleted:    app/(tabs)/index.tsx
+	deleted:    app/_layout.tsx
+	deleted:    app/modal.tsx
+	deleted:    assets/images/android-icon-background.png
+	deleted:    assets/images/android-icon-foreground.png
+	deleted:    assets/images/android-icon-monochrome.png
+	deleted:    assets/images/favicon.png
+	deleted:    assets/images/icon.png
+	deleted:    assets/images/partial-react-logo.png
+	deleted:    assets/images/react-logo.png
+	deleted:    assets/images/react-logo@2x.png
+	deleted:    assets/images/react-logo@3x.png
+	deleted:    assets/images/splash-icon.png
+	deleted:    components/external-link.tsx
+	deleted:    components/haptic-tab.tsx
+	deleted:    components/hello-wave.tsx
+	deleted:    components/parallax-scroll-view.tsx
+	deleted:    components/themed-text.tsx
+	deleted:    components/themed-view.tsx
+	deleted:    components/ui/collapsible.tsx
+	deleted:    components/ui/icon-symbol.ios.tsx
+	deleted:    components/ui/icon-symbol.tsx
+	deleted:    constants/theme.ts
+	deleted:    eslint.config.js
+	deleted:    hooks/use-color-scheme.ts
+	deleted:    hooks/use-color-scheme.web.ts
+	deleted:    hooks/use-theme-color.ts
+	deleted:    package-lock.json
+	deleted:    package.json
+	deleted:    scripts/reset-project.js
+	deleted:    tsconfig.json
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	App.tsx
+	components/BottomNav.tsx
+	components/CatalogView.tsx
+	components/HomeView.tsx
+	components/SearchView.tsx
+	dictionaryData.ts
+	dictionaryService.ts
+	files.txt
+	index.html
+	index.tsx
+	metadata.josn
+	node_modules/
+	status.txt
+	types.ts
+
+no changes added to commit (use "git add" and/or "git commit -a")
